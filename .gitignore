@@ -1,0 +1,23 @@
+# Python & IDE
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+*.egg-info/
+
+# Large dataset, warehouse DB, CSV marts & serialized model artifacts
+*.csv
+*.db
+*.sqlite
+*.sqlite3
+*.joblib
+data_marts/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
